@@ -1,0 +1,13 @@
+c,method,Ring,Concentrated Ring,Popular Nodes,Popular Sources,Popular Sources and Targets,web-Stanford,wiki-Vote,email-Eu-core
+0.1,Monte Carlo,,,,,,,,3301907
+0.1,Backward Push (deterministic),474014,462006,11121452,97005,11252883,1541765,1073586,465369
+0.1,Bidirectional-PPR,24627,65670,347202,14842,137800,428292,149518,25004
+0.1,Adaptive Bidirectional-PPR,,,,,,,,
+0.1,Weighted Estimators,25461,78509,67679,25461,68470,308921,25622,21350
+0.1,RoundingPush,17950,127052,3979915,16342,,,3527288,3105121
+0.5,Monte Carlo,14624863,17455440,,,13010071,,3175923,206162
+0.5,Backward Push (deterministic),338,13495,805149,422,415973,487902,25568,53181
+0.5,Bidirectional-PPR,3562,10428,62219,4294,32661,172306,18725,3656
+0.5,Adaptive Bidirectional-PPR,,,,,,,,
+0.5,Weighted Estimators,2092,13470,13113,2092,12718,54654,4210,2007
+0.5,RoundingPush,12344,55239,251285,12004,1553414,803969,109853,193858
